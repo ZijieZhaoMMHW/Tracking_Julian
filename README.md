@@ -116,4 +116,4 @@ Methods: [Sun et al. 2023](https://doi.org/10.1016/j.pocean.2022.102947), [Zhao 
 
 ## License
 
-GPL-3.0, following the reference MATLAB repository; see LICENSE. Attribution to original author Sun Di and modifying author Zijie Zhao is retained.
+GPL-3.0.
